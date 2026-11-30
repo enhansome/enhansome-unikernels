@@ -20,7 +20,7 @@
 
 ### Linux Binary Compatible
 
-* [Nanos](https://github.com/nanovms/nanos) ⭐ 3,238 | 🐛 86 | 🌐 C | 📅 2026-11-28 - Linux binary compatible unikernel focused on security.
+* [Nanos](https://github.com/nanovms/nanos) ⭐ 3,239 | 🐛 85 | 🌐 C | 📅 2026-11-29 - Linux binary compatible unikernel focused on security.
 * [HermiTux](https://github.com/ssrg-vt/hermitux) ⭐ 399 | 🐛 16 | 🌐 C | 📅 2026-10-21 - Research project from Virginia Tech, demonstrating advanced optimizations.
 * [OSv](http://osv.io) - Modular unikernel able to execute unmodified Linux binaries, developed in C++.
 
@@ -28,7 +28,7 @@
 
 * [IncludeOS](https://github.com/includeos/IncludeOS) ⭐ 5,259 | 🐛 108 | 🌐 C++ | 📅 2026-05-15 - Feature rich unikernel development library for C++.
 * [LING](https://github.com/cloudozer/ling) ⭐ 826 | 🐛 93 | 🌐 C | 📅 2022-04-17 - Erlang/Elixir unikernel development toolkit targeting Xen.
-* [Ultibo Core](https://github.com/ultibohub/Core) ⭐ 187 | 🐛 2 | 🌐 Pascal | 📅 2026-11-26 - Lazarus/FreePascal unikernel targeting Raspberry Pi as the runtime environment.
+* [Ultibo Core](https://github.com/ultibohub/Core) ⭐ 187 | 🐛 2 | 🌐 Pascal | 📅 2026-11-30 - Lazarus/FreePascal unikernel targeting Raspberry Pi as the runtime environment.
 * [rekernel](https://github.com/imbsky/rekernel) ⭐ 30 | 🐛 0 | 🌐 Makefile | 📅 2020-04-10 - Minimal setup for developing unikernels in ReasonML.
 * [Union](https://github.com/pmuens/union) ⭐ 1 | 🐛 9 | 🌐 Assembly | 📅 2018-05-19 - POSIX compliant unikernel written in Rust.
 * [binaryno](https://github.com/gmodena/binaryno) ⭐ 1 | 🐛 0 | 🌐 Rust | 📅 2020-02-23 - Rust unikernel running on bare ARM CortexM hardware.
@@ -42,7 +42,7 @@
 * [BareMetal](https://github.com/ReturnInfinity/BareMetal) ⭐ 934 | 🐛 1 | 🌐 Assembly | 📅 2026-06-12 - Self described as an exokernel, it can be used as the starting point for unikernel development.
 * [HermitCore](https://github.com/hermitcore/libhermit) ⚠️ Archived - A C-based, lightweight unikernel project from Aachen University.
 * [EbbRT](https://github.com/SESA/EbbRT) ⭐ 76 | 🐛 8 | 🌐 C | 📅 2024-07-23 - Boston University unikernel research project.
-* [Nautilus](https://github.com/HExSA-Lab/nautilus) ⭐ 52 | 🐛 8 | 🌐 C | 📅 2022-05-11 - Aerokernel from Sandia National Laboratories, supporting bare metal x86\_64 and Xeon Phi.
+* [Nautilus](https://github.com/HExSA-Lab/nautilus) ⭐ 53 | 🐛 8 | 🌐 C | 📅 2022-05-11 - Aerokernel from Sandia National Laboratories, supporting bare metal x86\_64 and Xeon Phi.
 * [unicycle](https://github.com/libunicycle/unicycle) ⭐ 14 | 🐛 0 | 🌐 C | 📅 2025-06-01 - Unikernel application framework developed in C.
 * [JML](https://github.com/yesco/jml) ⭐ 13 | 🐛 0 | 🌐 C | 📅 2024-05-23 - Proof of concept for a minimal web server unikernel implementing its own language.
 * [ClickOS](http://cnp.neclab.eu/projects/clickos) - Efficient network function virtualization platform, optimized for Xen and developed by NEC.
@@ -72,4 +72,4 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

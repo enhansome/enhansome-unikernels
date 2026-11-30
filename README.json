@@ -17,11 +17,11 @@
                 "id": 115159616,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T19:11:56Z",
-                "open_issues": 86,
+                "last_commit": "2026-11-29T19:50:37Z",
+                "open_issues": 85,
                 "owner": "nanovms",
                 "repo": "nanos",
-                "stars": 3238,
+                "stars": 3239,
                 "topics": [
                   "edge",
                   "microservice",
@@ -125,7 +125,7 @@
                 "id": 50970731,
                 "language": "Pascal",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T06:12:36Z",
+                "last_commit": "2026-11-30T05:33:35Z",
                 "open_issues": 2,
                 "owner": "ultibohub",
                 "repo": "Core",
@@ -323,7 +323,7 @@
                 "open_issues": 8,
                 "owner": "HExSA-Lab",
                 "repo": "nautilus",
-                "stars": 52,
+                "stars": 53,
                 "topics": [
                   "aerokernel",
                   "hpc",
@@ -527,7 +527,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:28:26.410Z",
+    "last_updated": "2026-11-30T15:36:25.825Z",
     "original_repository_info": {
       "archived": false,
       "description": ":zap: Curated list of unikernel resources",
