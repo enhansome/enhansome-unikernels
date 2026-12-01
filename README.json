@@ -18,10 +18,10 @@
                 "language": "C",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T19:50:37Z",
-                "open_issues": 85,
+                "open_issues": 87,
                 "owner": "nanovms",
                 "repo": "nanos",
-                "stars": 3239,
+                "stars": 3240,
                 "topics": [
                   "edge",
                   "microservice",
@@ -125,7 +125,7 @@
                 "id": 50970731,
                 "language": "Pascal",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T05:33:35Z",
+                "last_commit": "2026-12-01T01:11:44Z",
                 "open_issues": 2,
                 "owner": "ultibohub",
                 "repo": "Core",
@@ -243,7 +243,7 @@
                 "open_issues": 1,
                 "owner": "ReturnInfinity",
                 "repo": "BareMetal",
-                "stars": 934,
+                "stars": 935,
                 "topics": [
                   "assembly",
                   "baremetal",
@@ -527,7 +527,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T15:36:25.825Z",
+    "last_updated": "2026-12-01T22:44:42.110Z",
     "original_repository_info": {
       "archived": false,
       "description": ":zap: Curated list of unikernel resources",
