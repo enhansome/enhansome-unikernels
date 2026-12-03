@@ -17,11 +17,11 @@
                 "id": 115159616,
                 "language": "C",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T19:50:37Z",
+                "last_commit": "2026-12-02T15:21:53Z",
                 "open_issues": 87,
                 "owner": "nanovms",
                 "repo": "nanos",
-                "stars": 3240,
+                "stars": 3242,
                 "topics": [
                   "edge",
                   "microservice",
@@ -52,7 +52,7 @@
                 "open_issues": 16,
                 "owner": "ssrg-vt",
                 "repo": "hermitux",
-                "stars": 399,
+                "stars": 400,
                 "topics": [
                   "unikernel"
                 ]
@@ -125,7 +125,7 @@
                 "id": 50970731,
                 "language": "Pascal",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T01:11:44Z",
+                "last_commit": "2026-12-03T00:21:15Z",
                 "open_issues": 2,
                 "owner": "ultibohub",
                 "repo": "Core",
@@ -476,8 +476,8 @@
             "id": 47781176,
             "language": "C",
             "license": "ISC",
-            "last_commit": "2026-11-26T16:09:02Z",
-            "open_issues": 40,
+            "last_commit": "2026-12-02T17:00:17Z",
+            "open_issues": 41,
             "owner": "Solo5",
             "repo": "solo5",
             "stars": 1021,
@@ -527,7 +527,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:44:42.110Z",
+    "last_updated": "2026-12-03T03:54:40.242Z",
     "original_repository_info": {
       "archived": false,
       "description": ":zap: Curated list of unikernel resources",
